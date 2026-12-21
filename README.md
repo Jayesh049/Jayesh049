@@ -20,7 +20,7 @@ In my [seeded benchmark](https://github.com/Jayesh049/spectra-remediate/blob/mai
 
 **When should an imaging task be unavailable?** I co-built this educational project with a TypeScript MCP server, cited retrieval and Python model evaluation. Its [evaluation summary](https://github.com/Jayesh049/soft-wellness/blob/main/data/imaging-test/metrics-summary.json) lists seven of twelve tasks as unavailable. Two of the five available tasks have evaluation caveats.
 
-[Hackathon walkthrough](https://youtu.be/Qvs_QK4meHc) · Education only. No clinical validation.
+[Run the local demo with synthetic data](https://github.com/Jayesh049/soft-wellness/tree/5b2a2c2490bf5920d4c8f099c904f33e6e58e604#try-the-mcp-server) · Education only. No clinical validation.
 
 ### [Eat Fit](https://github.com/Jayesh049/FoodApp_Backend)
 
