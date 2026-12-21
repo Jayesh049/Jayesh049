@@ -1,29 +1,33 @@
-### Hi, I'm Jayesh, an Applied AI Engineer
+# Jayesh Kumar Singh · Full-stack AI engineer
 
-I build AI systems that check their own work before a person relies on them: LLM agents, MCP servers, RAG and application security, on a full-stack base of TypeScript, Node.js, .NET and Python.
+I build software for teams that need to check the result before they act. At EESL, I work on document search, access approvals and invoice tracking with Angular, .NET and SQL. I started in backend development in 2023 and worked in database operations before moving into full-stack engineering.
 
-📍 Delhi, India (IST) · open to remote roles · [LinkedIn](https://www.linkedin.com/in/singhkjayesh/) · [Portfolio](https://jayesh049.github.io/tech-sky-portfolio/) · jayesh.singh431@gmail.com
+Noida, India · UTC+5:30 · Open to remote work
 
----
+[Portfolio](https://jayesh049.github.io/tech-sky-portfolio/) · [Resume (PDF)](https://jayesh049.github.io/tech-sky-portfolio/Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/singhkjayesh/) · [Email](mailto:jayesh.singh431@gmail.com)
 
-#### 🛡️ [SPECTRA Remediate](https://github.com/Jayesh049/spectra-remediate): an AppSec agent that proves its fixes
+## Selected projects
 
-Finds security bugs, writes one small fix per bug, keeps a fix only if a re-scan shows the bug is gone, and opens a pull request through its GitHub App. A person always merges.
+### [SPECTRA Remediate](https://github.com/Jayesh049/spectra-remediate)
 
-**21/21** seeded bugs found · **12/14** fixes verified · **14/14** fake fixes rejected
+**When should a proposed code change reach a reviewer?** I built a Fastify API and Next.js console that apply a supported change, repeat the static check and leave merging to a maintainer. PostgreSQL row-level security separates tenants.
 
-[![SPECTRA Remediate: 2-minute demo](https://img.youtube.com/vi/y8e8Ws2NfEU/hqdefault.jpg)](https://youtu.be/y8e8Ws2NfEU)
+In my [seeded benchmark](https://github.com/Jayesh049/spectra-remediate/blob/main/benchmarks/out/fix-accuracy.json), 14 of 21 findings had a supported fix. Twelve passed static checks. All 14 comment-only controls were rejected. A static pass still needs review and runtime tests.
 
-[Live demo](https://spectra-remediate-site.onrender.com/) · TypeScript · Fastify · Next.js · PostgreSQL with row-level security · GitHub App
+[Example pull request](https://github.com/Jayesh049/spectra-demo/pull/1) · [Demo](https://spectra-remediate-site.onrender.com/) · [Video](https://youtu.be/y8e8Ws2NfEU)
 
-#### 🩺 [Soft Wellness](https://github.com/Jayesh049/soft-wellness): education-only healthcare AI
+### [Soft Wellness](https://github.com/Jayesh049/soft-wellness)
 
-A 17-tool MCP server (stdio and Streamable HTTP), RAG with cited answers over public-domain medical texts, lab-report checks against reference ranges, and imaging models that go live only after passing a held-out test (5 of 12 pass).
+**When should an imaging task be unavailable?** I co-built this educational project with a TypeScript MCP server, cited retrieval and Python model evaluation. Its [evaluation summary](https://github.com/Jayesh049/soft-wellness/blob/main/data/imaging-test/metrics-summary.json) lists seven of twelve tasks as unavailable. Two of the five available tasks have evaluation caveats.
 
-[Live demo](https://mcp-server-amber-two.vercel.app/) · Next.js · Node.js · PostgreSQL with Prisma · PyTorch · MCP · FHIR
+[Hackathon walkthrough](https://youtu.be/Qvs_QK4meHc) · Education only. No clinical validation.
 
----
+### [Eat Fit](https://github.com/Jayesh049/FoodApp_Backend)
 
-**Stack:** OpenAI and Claude APIs · MCP · RAG · PyTorch · TypeScript and Node.js · .NET (C#) · Python · React and Next.js · Angular · PostgreSQL · MySQL · MSSQL · Oracle · Docker · GitHub Actions · AWS
+**What if the browser closes during checkout?** The Node.js API calculates prices from MongoDB records and can reconcile confirmation through the payment provider. The [React client](https://github.com/Jayesh049/FoodApp_Frontend) shows the order to the customer.
 
-**How I work:** tests and benchmarks first, a person approves anything risky, and AI coding tools (Cursor, Claude) with review on every change.
+[Checkout implementation](https://github.com/Jayesh049/FoodApp_Backend/blob/main/controller/bookingController.js) · [Storefront](https://foodapp-frontend-z1zg.onrender.com/)
+
+## Open-source interests
+
+I'm interested in reproducible evaluation fixtures, reliable API integrations and developer tools that explain why a check failed. I welcome conversations about those problems and full-stack engineering roles.
